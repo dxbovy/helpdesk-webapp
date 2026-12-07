@@ -21,6 +21,6 @@ Aplikacja webowa do obsługi zgłoszeń serwisowych
 ## Uruchomienie aplikacji
 
 ### Środowisko serwerowe (prezentacja)
-Aplikacja jest uruchomiona na serwerze WWW dostępnym w prywatnej sieci Tailscale pod adresem:
+Aplikacja jest uruchomiona na serwerze WWW dostępnym pod adresem:
 * Panel testowy: `http://localhost/index.php`
 * Endpoint API: `http://localhost/api.php`
