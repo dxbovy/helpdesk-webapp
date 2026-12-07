@@ -22,5 +22,5 @@ Aplikacja webowa do obsługi zgłoszeń serwisowych
 
 ### Środowisko serwerowe (prezentacja)
 Aplikacja jest uruchomiona na serwerze WWW dostępnym w prywatnej sieci Tailscale pod adresem:
-* Panel testowy: `http://100.73.234.82/index.php`
-* Endpoint API: `http://100.73.234.82/api.php`
+* Panel testowy: `http://localhost/index.php`
+* Endpoint API: `http://localhost/api.php`
