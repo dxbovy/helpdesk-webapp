@@ -1,7 +1,7 @@
 # HELPDESK
 
 Aplikacja webowa do obsługi zgłoszeń serwisowych
-* **Jan Dębowy** (284134)
+* **Jan Dębowy**
 * **Kasjan Zalewski**
 * **Grupa:** 4
 
