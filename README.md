@@ -20,7 +20,18 @@ Aplikacja webowa do obsługi zgłoszeń serwisowych
 
 ## Uruchomienie aplikacji
 
-### Środowisko serwerowe (prezentacja)
+### Środowisko serwerowe
 Aplikacja jest uruchomiona na serwerze WWW dostępnym pod adresem:
 * Panel testowy: `http://localhost/index.php`
 * Endpoint API: `http://localhost/api.php`
+
+### Walidacje
+
+Sprawdzanie metody HTTP (odrzucanie metod innych niż POST)
+Logowanie (sprawdzanie czy email ma poprawny hasło, czy użytkownik istnieje, czy hasło zgadza się z hashem, czy hasło ma 8 znaków)
+Niektóre akcje może zrobić tylko admin, niektóre tylko serwisant itp.
+Długości niektórych pól muszą się zgadzać np. Komentarz nie może być pusty
+Duplikaty np. nie mogą być dwie firmy o tym samym NIPie
+Limit 50MB dla załączników
+Blokada ponownego zamknięcia i nowych zgłoszeń
+
